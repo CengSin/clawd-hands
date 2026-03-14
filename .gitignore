@@ -1,0 +1,27 @@
+node_modules
+.DS_Store
+data/*.json
+data/app.db
+data/app.db-wal
+data/app.db-shm
+data/packages/
+.cache/
+*.log
+.env
+.env.local
+.env.*.local
+TODO.md
+docs/docs.md
+restart.sh
+/gemini/
+.idea/
+
+# Editors
+.vscode/
+
+# OS
+._*
+
+# Testing
+coverage/
+.nyc_output/

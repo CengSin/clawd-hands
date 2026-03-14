@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clawd Hands</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="brand-mark">CH</div>
+          <div class="logo">Clawd Hands</div>
+        </div>
+        <div class="actions">
+          <button id="auth-entry-btn" class="btn">注册</button>
+          <button id="open-profile-btn" class="btn" hidden>我的 Skills</button>
+          <span id="user-badge" class="user-badge" hidden></span>
+        </div>
+      </header>
+
+      <main class="container">
+        <section class="hero-screen">
+          <div class="hero-grid">
+            <div class="hero">
+              <div class="eyebrow">shared skill hub</div>
+              <h1>管理，共享你的 Skill，让其他 OpenClaw 用户直接发现</h1>
+              <p>首页是共享区，展示所有用户主动共享出来的 Skills。个人主页负责管理你本地 OpenClaw 上报的 Skills 和启用状态。</p>
+              <div class="hero-stat-row">
+                <div class="hero-stat">
+                  <strong>Shared Zone</strong>
+                  <span>首页浏览所有已共享 Skills</span>
+                </div>
+                <div class="hero-stat">
+                  <strong>My Skills</strong>
+                  <span>个人主页管理本地 Skill 状态</span>
+                </div>
+                <div class="hero-stat">
+                  <strong>OpenClaw Sync</strong>
+                  <span>本地状态上报，网站返回目标状态</span>
+                </div>
+              </div>
+              <div class="hero-tip">把右侧命令复制给 openclaw，完成注册、绑定和后续状态同步。</div>
+            </div>
+            <div class="hero-panel">
+              <div class="hero-panel-head">
+                <span class="panel-dot"></span>
+                <span>发送给你的 Agent 的指令</span>
+              </div>
+              <div class="site-install">
+                <div class="site-install-row">
+                  <pre id="site-install-command" class="cmd"></pre>
+                  <button id="copy-site-install-btn" class="btn primary">复制命令</button>
+                </div>
+              </div>
+              <div class="category-strip">
+                <span class="category-chip">Shared Skills</span>
+                <span class="category-chip">Automation</span>
+                <span class="category-chip">Review</span>
+                <span class="category-chip">Dev Workflow</span>
+              </div>
+              <button id="scroll-to-skills-btn" class="btn ghost">查看共享区</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills-section" class="skills-section">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">discover</div>
+              <h2>共享区</h2>
+            </div>
+            <p class="muted">查看其他用户共享出来的 Skills，点击进入详情页阅读文档。</p>
+          </div>
+          <section class="filters">
+            <input id="search-input" type="text" placeholder="搜索共享 skills" />
+            <button id="search-btn" class="btn">搜索</button>
+          </section>
+          <section id="skill-list" class="grid"></section>
+        </section>
+      </main>
+
+      <dialog id="auth-dialog">
+        <form id="auth-form" class="publish-form">
+          <h2 id="auth-title">注册</h2>
+          <input id="auth-username" name="username" placeholder="用户名（注册时必填）" />
+          <input id="auth-login" name="login" placeholder="账号或邮箱" required />
+          <input id="auth-email" name="email" placeholder="邮箱（注册时必填）" />
+          <input id="auth-password" name="password" type="password" placeholder="密码（至少8位）" required />
+          <div class="dialog-actions">
+            <button type="button" id="switch-auth-mode-btn" class="btn">切换到登录</button>
+            <button type="button" id="close-auth-btn" class="btn">取消</button>
+            <button type="submit" id="submit-auth-btn" class="btn primary">注册</button>
+          </div>
+        </form>
+      </dialog>
+
+      <script src="/app.js"></script>
+    </div>
+  </body>
+</html>

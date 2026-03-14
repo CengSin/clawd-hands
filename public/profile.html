@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的 Skills</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="/" class="logo no-underline brand-inline">
+          <span class="brand-mark">CH</span>
+          <span>Back to Clawd Hands</span>
+        </a>
+      </header>
+      <main class="profile-container">
+        <section class="page-intro">
+          <div class="eyebrow">my skills</div>
+          <h1>个人主页</h1>
+          <p class="muted">管理账号资料、查看 OpenClaw 上报的本地 Skills，并设置目标状态与共享状态。</p>
+        </section>
+
+        <section class="card panel-card">
+          <h2>个人信息</h2>
+          <form id="profile-form" class="profile-form">
+            <label>用户名</label>
+            <input id="profile-username" name="username" />
+            <label>头像 URL</label>
+            <input id="profile-avatar" name="avatarUrl" placeholder="https://..." />
+            <div id="profile-meta" class="muted"></div>
+            <div class="dialog-actions">
+              <button type="submit" class="btn primary">保存资料</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="card panel-card">
+          <h2>我的 Skills</h2>
+          <div id="profile-feedback" class="feedback-banner" hidden></div>
+          <div id="reported-skills-list" class="stack-list muted">加载中...</div>
+        </section>
+      </main>
+      <input id="skill-package-input" type="file" accept=".zip,application/zip" hidden />
+      <script src="/profile.js"></script>
+    </div>
+  </body>
+</html>
